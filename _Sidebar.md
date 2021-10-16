@@ -1,0 +1,1 @@
+1. [Replication controller](https://github.com/VijayIndia/kubernetes/wiki/Replication-controller-and-Replicasets)
