@@ -27,11 +27,11 @@ The manifest file of replication file consist of the following fields:
 
 | **Commands** | **Specification** |
 | --- | --- |
-| kubectl create -f rc-definition.yml | Create a ReplicationController |
-| Kubectl get replicationcontroller | Get the ReplicationController |
-| Kubectl scale --replicas=6 replicacontroller (TYPE)myapp-replicacontroller(NAME)<br/> Kubectl scale –replicas=6 -f rc-definition.yml| Scale the replicas |
-| Kubectl replace -f rc-definition.yml | Update the value replicas in yml file |
-| 1. kubectl delete rc myapp-replicacontroller <br/>2. kubectl delete -f rc-definition.yml | Delete replication controller |
+| _kubectl create -f rc-definition.yml_ | Create a ReplicationController |
+| _Kubectl get replicationcontroller_ | Get the ReplicationController |
+| _Kubectl scale --replicas=6 replicacontroller (TYPE)myapp-replicacontroller(NAME)_<br/> _Kubectl scale –replicas=6 -f rc-definition.yml_| Scale the replicas |
+| _Kubectl replace -f rc-definition.yml_ | Update the value replicas in yml file |
+| 1. _kubectl delete rc myapp-replicacontroller_ <br/>2. _kubectl delete -f rc-definition.yml_ | Delete replication controller |
 
 **Replica Set**
 
@@ -45,9 +45,9 @@ The replica set are also known as next generation replication controller.
 
 | **Commands** | **Specification** |
 | --- | --- |
-| kubectl create -f rs-definition.yml | Create a Replicationset |
-| Kubectl get replicaset | Get the Replicationset |
-| Kubectl scale --replicas=6 replicaset (TYPE)myapp-replicaset(NAME)<br/>Kubectl scale –replicas=6 -f rs-definition.yml| Scale the replicas |
-| Kubectl replace -f rs-definition.yml | Update the value replicas in yml file |
-| 1. kubectl delete rs myapp-replicacontroller <br/>2. kubectl delete -f rs-definition.yml | Delete replication set |
+| _kubectl create -f rs-definition.yml_ | Create a Replicationset |
+| _Kubectl get replicaset_ | Get the Replicationset |
+| _Kubectl scale --replicas=6 replicaset (TYPE)myapp-replicaset(NAME)_<br/>_Kubectl scale –replicas=6 -f rs-definition.yml_| Scale the replicas |
+| _Kubectl replace -f rs-definition.yml_ | Update the value replicas in yml file |
+| 1. _kubectl delete rs myapp-replicacontroller_ <br/>2. _kubectl delete -f rs-definition.yml_ | Delete replication set |
 
