@@ -1,7 +1,3 @@
-
-
-
-
 ---
 Replication controller and Replicasets
 ---
