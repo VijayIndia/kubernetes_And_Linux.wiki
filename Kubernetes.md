@@ -16,6 +16,8 @@ Replication controller and Replicasets
 4. A label of an existing pod&#39;s changes to a value which is same as the replication controller label-selector
 5. Someone decreases the desired number of pods
 
+![Replication controller](https://user-images.githubusercontent.com/15185122/137596308-0f1e31df-8a24-4f62-b965-957a5b6a7372.png)
+
 **Structure of Replication Controller YML**
 
 The manifest file of replication file consist of the following fields:
@@ -24,6 +26,9 @@ The manifest file of replication file consist of the following fields:
 - **kind** : This field specify the type of object for which the manifest belongs to. Here, it is ReplicationController.
 - **metadata** : This field includes the metadata for the object. It mainly includes two fields: name and labels of replication controller.
 - **spec** : This field specifies the label selector to be used to select the pods, number of replicas of the pod to be run and the container or list of containers which the pod will run. In the above example, we are running 3 replicas of nginx container.
+
+
+![Structure](https://user-images.githubusercontent.com/15185122/137596410-cb7cca5b-cf30-4992-85b1-039a60e09837.png)
 
 | **Commands** | **Specification** |
 | --- | --- |
@@ -41,7 +46,7 @@ The replica set are also known as next generation replication controller.
 | :- | :- |
 |<p>Equality based selector</p><p>1) Equality based selectors allow filtering by label keys and values. Matching objects must satisfy all of the specified label constraints, though they may have additional labels as well. </p><p>2) ` `= , == , !=</p><p>For example, if we provide the following selectors:<br>**env = prod<br>tier != frontend**<br>Here, we’ll select all resources with key equal to environment and value equal to production. The latter selects all resources with key equal to tier and value distinct from frontend, and all resources with no labels with the tier key.</p><p></p>|<p>Set based selector</p><p>1) Set-based label selectors allow filtering keys according to a set of values.</p><p>2) in , notin, exists</p><p>For example, if we provide the following selectors:<br>**env in (prod, qa)<br>tier notin (frontend, backend)<br>partition**<br>Here, in the first selector will selects all resources with key equal to environment and value equal to production or qa.<br>The second example selects all resources with key equal to tier and values other than frontend and backend, and all resources with no labels with the tier key. The third example selects all resources including a label with key partition; no values are checked.</p> <p>selector: matchLabels: env: prod matchExpressions: - { key: tier, operator: In, values: [frontend] }</p>|
 
-
+![structure-replicaset](https://user-images.githubusercontent.com/15185122/137596489-6e6f4d94-c072-4398-a46f-8b64f84bbe51.png)
 
 | **Commands** | **Specification** |
 | --- | --- |
