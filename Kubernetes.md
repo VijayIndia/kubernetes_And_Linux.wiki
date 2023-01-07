@@ -56,3 +56,5 @@ The replica set are also known as next generation replication controller.
 | _Kubectl replace -f rs-definition.yml_ | Update the value replicas in yml file |
 | 1. _kubectl delete rs myapp-replicacontroller_ <br/>2. _kubectl delete -f rs-definition.yml_ | Delete replication set |
 
+![Kubernetes_Architecture](https://user-images.githubusercontent.com/15185122/211121491-521d74eb-ba10-42b8-a045-9aee49824135.png)
+
